@@ -1,0 +1,14 @@
+numpy
+pandas
+Pillow
+scipy
+scikit-learn==1.7.2
+matplotlib
+PyYAML
+torch
+torchvision
+timm
+albumentations>=2,<3
+opencv-python-headless
+jupyterlab
+ipykernel

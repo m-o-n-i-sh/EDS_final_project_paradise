@@ -1,0 +1,30 @@
+# Image-only baseline: fine-tune a pretrained backbone on the clean PlantVillage splits.
+# Relative paths are resolved against the repository root.
+# Any value can be overridden from the CLI, e.g.  --set train.epochs=5 seed=1
+
+name: effnetv2s_baseline
+seed: 0
+
+data:
+  splits_dir: data/splits       # produced by data/prepare_splits.py
+  image_root: data/legacy_plantvillage       # the original project's images (read-only)
+  image_size: 224
+  num_workers: 4
+  limit: null                   # e.g. 300 for a quick smoke test on a class-balanced subset
+
+model:
+  backbone: tf_efficientnetv2_s.in21k_ft_in1k   # same backbone as RAKTM-Net, for a fair comparison
+  pretrained: true
+  drop_rate: 0.2
+
+train:
+  epochs: 15
+  batch_size: 64
+  lr: 3.0e-4
+  weight_decay: 0.05
+  warmup_epochs: 1
+  label_smoothing: 0.0          # kept at 0 so calibration results are not confounded
+  amp: true                     # bf16 autocast on CUDA
+
+eval:
+  ece_bins: 15

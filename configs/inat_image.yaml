@@ -1,0 +1,30 @@
+# Image-only model on the iNaturalist disease dataset (stage 1 of the fusion pipeline).
+# The split setting is chosen with --set data.splits_dir=data/inat/image_splits/<random|temporal|spatial>
+# Relative paths are resolved against the repository root.
+
+name: inat_image_random
+seed: 0
+
+data:
+  splits_dir: data/inat/image_splits/random
+  image_root: data/inat
+  image_size: 384               # field photos are fine-grained; iNat "medium" is <= 500 px
+  num_workers: 4
+  limit: null
+
+model:
+  backbone: tf_efficientnetv2_s.in21k_ft_in1k
+  pretrained: true
+  drop_rate: 0.2
+
+train:
+  epochs: 20
+  batch_size: 32
+  lr: 2.0e-4
+  weight_decay: 0.05
+  warmup_epochs: 1
+  label_smoothing: 0.0
+  amp: true
+
+eval:
+  ece_bins: 15
