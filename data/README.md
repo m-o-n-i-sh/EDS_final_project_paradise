@@ -4,18 +4,17 @@ The study uses 9,361 research-grade iNaturalist observations from 4,542 contribu
 
 ## Obtain the study snapshot
 
-For the exact offline dataset, obtain **DATASET_EDS_CLEAN.zip** and **EDS_Observation_Snapshot.zip** from Team 10. The team can share these as restricted downloads on its university drive. The repository provides the upstream sources below. A hosted team archive URL has not been supplied.
+Download [**DATASET_EDS.zip** from Google Drive](https://drive.google.com/file/d/1t3lmWI4Xj-QmOr52avU65EQddHCjAPE-/view). The repository also provides the public upstream sources below.
 
-From the repository root, with both downloads in its parent directory:
+The archive contains a `PlantDiseaseResearch/data/` directory. From this repository root, extract the archive into a temporary directory and copy its dataset folders into `data/`:
 
 ```sh
-python -m zipfile -e ../DATASET_EDS_CLEAN.zip .
-python -m zipfile -e ../EDS_Observation_Snapshot.zip .
-python data/restore_archive_paths.py
-python weather/fetch_power.py --index-only
+python -m zipfile -e ../DATASET_EDS.zip ../dataset_download
+cp -R ../dataset_download/PlantDiseaseResearch/data/inat data/
+cp -R ../dataset_download/PlantDiseaseResearch/data/external data/
 ```
 
-The first archive stores original photograph bytes, downloaded weather and climate records, Natural Earth land outlines, and the photo attribution manifest. Identical payloads are stored once. The restoration command recreates 951 additional paths from the archive map so each observation retains its intended inputs. The second archive preserves the selected observation table and ordered class catalogue. The live GBIF builder queries a changing service, and the local survey CSVs omit observer and additional-photo fields. These two frozen intermediate files preserve the cohort and label order without a new collection.
+The archive stores the selected observation table, ordered class catalogue, original photograph bytes, downloaded weather and climate records, Natural Earth land outlines, prepared splits and the photo attribution manifest. These files preserve the study cohort and label order without requiring a new online collection.
 
 ```text
 data/

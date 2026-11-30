@@ -16,7 +16,7 @@ Can the place and date of a field photograph help identify a plant disease when 
 
 The paired dataset contains **9,361 observations**, **16,600 photographs**, **16 disease classes**, **4,542 observers** and **81 countries**. Research-grade iNaturalist observations were retrieved through GBIF. Records needed a day-precision date from 2005 onwards, unobscured coordinates, no geospatial quality flag, and a Creative Commons-licensed photograph. Reported coordinate uncertainty was limited to 10 km. Larger classes were sampled down to 1,000 observations.
 
-Hourly Open-Meteo weather covers the 28 complete days preceding each observation. NASA POWER provides observations and 2001–2020 normals for climate anomalies. Europe accounts for 53% of observations and North America for 43%. Community labels and gridded estimates limit the interpretation of individual cases. [Dataset sources, archives and extraction](data/README.md) · [Citable GBIF occurrence download](https://doi.org/10.15468/dl.dtv5fu)
+Hourly Open-Meteo weather covers the 28 complete days preceding each observation. NASA POWER provides observations and 2001–2020 normals for climate anomalies. Europe accounts for 53% of observations and North America for 43%. Community labels and gridded estimates limit the interpretation of individual cases. [Download the prepared dataset](https://drive.google.com/file/d/1t3lmWI4Xj-QmOr52avU65EQddHCjAPE-/view) · [Dataset sources, archives and extraction](data/README.md) · [Citable GBIF occurrence download](https://doi.org/10.15468/dl.dtv5fu)
 
 ![Geographical distribution of the observations and the grape, apple and rose host groups](results/figures/01_locations.png)
 
@@ -60,7 +60,7 @@ python -m jupyter lab notebooks
 
 For a CUDA machine, choose matching PyTorch and torchvision builds for the installed driver before installing the remaining dependencies. The neural scripts support CPU and use BF16 autocast on CUDA; the supplied cluster recipes requested an A100 GPU slice. The tabular and statistical stages run on CPU. The pretrained backbone requires either an existing cache or internet access when training. [Official PyTorch installation selector](https://pytorch.org/get-started/locally/)
 
-For a read-only demonstration, open the linked report and results above. For offline data preparation, obtain the two team archives, follow the [dataset setup](data/README.md), then use notebooks 02–03. The [execution guide](docs/EXECUTION.md) gives the commands for each stage, model prerequisites and optional full-run jobs.
+For a read-only demonstration, open the linked report and results above. For offline data preparation, download the prepared dataset archive, follow the [dataset setup](data/README.md), then use notebooks 02–03. The [execution guide](docs/EXECUTION.md) gives the commands for each stage, model prerequisites and optional full-run jobs.
 
 ## Repository structure
 
@@ -85,10 +85,7 @@ status.sh           Optional local/Slurm progress check
 
 ## Project Demonstration Video
 
-**Video link pending — Team 10 will add the public recording here.**
-
-<!-- Replace the preceding sentence with a Markdown link titled “Watch the Team 10 demonstration” pointing to the final public recording. -->
-[Recording guide](docs/DEMO_VIDEO_GUIDE.md)
+[Watch the Team 10 project demonstration](https://drive.google.com/file/d/10b2Q9TqbEvm3pN8LK4wnxfV4kd6tVs1E/view?usp=sharing)
 
 ## Team members
 
