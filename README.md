@@ -1,6 +1,6 @@
 # Location, Season or Weather? Evaluating Context in Plant Disease Identification
 
-**Mahindra University · Essentials of Data Science (CS5113) · Team 10**
+**Essentials of Data Science (CS5113) Final Project -- Team 10**
 
 Can the place and date of a field photograph help identify a plant disease when its visual symptoms are hard to see? This project compares an image classifier with models that also receive location, season and weather. Location and season recover up to **28.2 percentage points** of accuracy under severe image degradation. Historical weather distinguishes some pathogens on the same host, but adds little to identification once location and season are available.
 
