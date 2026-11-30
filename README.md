@@ -4,7 +4,7 @@
 
 Can the place and date of a field photograph help identify a plant disease when its visual symptoms are hard to see? This project compares an image classifier with models that also receive location, season and weather. Location and season recover up to **28.2 percentage points** of accuracy under severe image degradation. Historical weather distinguishes some pathogens on the same host, but adds little to identification once location and season are available.
 
-[Final project report](docs/Final_Project_Report.pdf) · [Project proposal](docs/Project_Proposal.pdf) · [Results and figures](results/README.md) · [Execution guide](docs/EXECUTION.md)
+[Final project report](docs/Final_Project_Report.pdf) · [Results and figures](results/README.md) · [Execution guide](docs/EXECUTION.md)
 
 ## Research objectives
 
@@ -67,8 +67,8 @@ For a read-only demonstration, open the linked report and results above. For off
 ```text
 analysis/           Host comparisons, regional tests, bootstrap and reporting
 configs/            YAML settings for the image classifier
-data/               Dataset guide, restoration and split-preparation scripts
-docs/               Course report, proposal, execution and video guides
+data/               Dataset guide and split-preparation scripts
+docs/               Final project report and execution guide
 gbif/               Occurrence queries, filtering, photo acquisition and citation
 lib/                Shared datasets, transforms, features, metrics and networks
 notebooks/          Eight ordered workflow notebooks
@@ -79,7 +79,6 @@ train*.py           Image and end-to-end model training
 extract_features.py Clean and degraded image predictions
 fusion*.py          Clean and corruption-conditioned late fusion
 evaluate.py         Checkpoint evaluation on an image manifest
-conformal.py        Separate earlier calibration study
 status.sh           Optional local/Slurm progress check
 ```
 
@@ -98,4 +97,4 @@ status.sh           Optional local/Slurm progress check
 
 ## References
 
-The report and proposal include the literature used by the team, including Mac Aodha, Cole and Perona on presence-only geographical priors (ICCV 2019), Agrios on plant pathology (2005) and Efron and Tibshirani on the bootstrap (1993). The dataset guide identifies the occurrence download, weather services, map data and individual image licences. [Project report](docs/Final_Project_Report.pdf) · [Proposal](docs/Project_Proposal.pdf) · [Dataset references and attribution](data/README.md)
+The final report contains the literature used by the team. The dataset guide identifies the occurrence download, weather services, map data and individual image licences. [Project report](docs/Final_Project_Report.pdf) · [Dataset references and attribution](data/README.md)

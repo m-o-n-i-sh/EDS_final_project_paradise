@@ -17,7 +17,7 @@ Usage (from the repository root; needs internet, so run on the login node):
     python gbif/survey_gbif.py
     python gbif/survey_gbif.py --max-per-class 500 --only "Venturia inaequalis"
 """
-from __future__ import annotationsj
+from __future__ import annotations
 import argparse
 import json
 import random
@@ -57,7 +57,7 @@ CANDIDATES = [
     ("Podosphaera xanthii", "cucurbit powdery mildew", "cucurbits", None),
     ("Cronartium ribicola", "white pine blister rust", "pine / currant", None),
     ("Exobasidium vaccinii", "azalea/blueberry leaf gall", "ericaceae", None),
-    # Second round: more crop diseases, incl. corn diseases that also appear in PlantDoc.
+    # Second round: additional crop diseases, including corn diseases.
     ("Mycosarcoma maydis", "corn smut", "maize", None),
     ("Puccinia sorghi", "common corn rust", "maize", "dew-period models"),
     ("Exserohilum turcicum", "northern corn leaf blight", "maize", "wetness-temperature"),

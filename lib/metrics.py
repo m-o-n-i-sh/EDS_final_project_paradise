@@ -29,7 +29,7 @@ def compute_metrics(logits: np.ndarray, labels: np.ndarray, class_names: list[st
         labels, preds, labels=range(num_classes), zero_division=0
     )
     # Macro-F1 averages over classes present in the ground truth, so evaluation sets that
-    # lack some classes (e.g. PlantDoc has no Target Spot) are not penalised for them.
+    # Splits that lack some classes are not penalised for those absent classes.
     present = np.unique(labels)
     return {
         "num_samples": int(len(labels)),

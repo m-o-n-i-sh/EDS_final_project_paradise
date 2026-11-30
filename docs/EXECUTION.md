@@ -74,7 +74,3 @@ python analysis/make_figures.py
 ```
 
 Host-group analysis requires features and splits only. Bootstrap and knowledge-fusion jobs require the corresponding prediction arrays from notebook 07. Regional comparisons need clean and degraded image predictions. The end-to-end summary consumes metrics from the matched neural runs; generate the final figures after the dependent analysis jobs succeed. Generated outputs use `runs/` and `paper/{figures,tables}/`. The report assets in `results/` remain independent of those directories.
-
-## Earlier image-only calibration work
-
-The source tree also contains an earlier PlantVillage/PlantDoc pipeline: `data/prepare_splits.py`, `data/prepare_plantdoc.py`, `configs/baseline.yaml`, `conformal.py`, `analysis/conformal_figures.py` and the baseline/PlantDoc Slurm jobs. These operate on a different label space. Their source has been preserved for completeness. Its exact PlantVillage input tree and historical annotation splits were absent, so the released paired dataset supports the 16-class course study only. If those earlier inputs are restored, the scripts expect `data/legacy_plantvillage/{train,val,test}/annotations.csv`, the image paths named therein, and `data/legacy_plantvillage/PlantVillage/PlantVillage/`. The two upstream PlantDoc repositories belong under `data/external/`. [PlantDoc images](https://github.com/pratikkayal/PlantDoc-Dataset) · [PlantDoc boxes](https://github.com/pratikkayal/PlantDoc-Object-Detection-Dataset)

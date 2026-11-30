@@ -19,7 +19,6 @@ The archive stores the selected observation table, ordered class catalogue, orig
 ```text
 data/
 ├── external/naturalearth/ne_110m_land.geojson
-├── archive_aliases.json
 └── inat/
     ├── observations.csv, classes.json, photos.csv
     ├── images/<gbif_id>_<photo_index>.jpg
@@ -27,7 +26,7 @@ data/
     └── power/
         ├── daily/<cell>_<date>.json
         ├── clim/<cell>.json
-        └── index.csv                  generated offline by --index-only
+        └── index.csv
 ```
 
 | File | Fields and use |
@@ -65,6 +64,6 @@ The GBIF selection, photo links and weather are retrieved by the scripts. For a 
 
 ## Attribution and redistribution
 
-The GBIF download metadata specifies CC BY-NC 4.0. Each photograph has its own licence. The manifest contains CC0 (902), BY (2,868), BY-SA (293), BY-ND (23), BY-NC (12,332), BY-NC-SA (113) and BY-NC-ND (69); each of the 16,600 entries has a rights holder. Preserve attribution, source URLs and licence links. Noncommercial, share-alike and no-derivatives conditions apply where specified. Keep the observation snapshot under controlled access because it includes contributor identifiers paired with precise coordinates. Public readers can obtain records directly from the linked sources. [Creative Commons licence guide](https://creativecommons.org/cc-licenses/)
+The GBIF download metadata specifies CC BY-NC 4.0. Each photograph has its own licence. The manifest contains CC0 (902), BY (2,868), BY-SA (293), BY-ND (23), BY-NC (12,332), BY-NC-SA (113) and BY-NC-ND (69); each of the 16,600 entries has a rights holder. Preserve attribution, source URLs and licence links. Noncommercial, share-alike and no-derivatives conditions apply where specified. Use contributor and location fields responsibly. [Creative Commons licence guide](https://creativecommons.org/cc-licenses/)
 
 Weather attribution: Open-Meteo (P. Zippenfenig, 2023), including modified Copernicus Climate Change Service ERA5/ERA5-Land information; NASA Langley Research Center POWER Project and MERRA-2. Map outlines: Natural Earth. [Open-Meteo dataset citation](https://doi.org/10.5281/zenodo.7970649)

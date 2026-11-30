@@ -1,4 +1,4 @@
-"""Evaluate trained runs on any split CSV (e.g. PlantDoc) and save logits for later analysis.
+"""Evaluate trained runs on a split CSV and save logits for later analysis.
 
 For each run directory, writes:
     eval_<name>.npz    logits for every row of the CSV (+ labels, -1 = outside our label space)
@@ -6,8 +6,8 @@ For each run directory, writes:
                        plus confidence on out-of-label-space rows
 
 Usage (from the repository root):
-    python evaluate.py --runs runs/effnetv2s_baseline_seed* \\
-        --csv data/splits/plantdoc_cls.csv --image-root data/external --name plantdoc_cls
+    python evaluate.py --runs runs/inat_image_random_seed0 \\
+        --csv data/inat/image_splits/random/test.csv --image-root data/inat --name random_test
 """
 
 from __future__ import annotations

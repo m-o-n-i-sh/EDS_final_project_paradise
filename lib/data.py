@@ -1,4 +1,4 @@
-"""Image-only dataset and transforms for the clean PlantVillage splits."""
+"""Image dataset and transforms for the plant disease classification splits."""
 
 from __future__ import annotations
 
@@ -37,7 +37,7 @@ def build_transform(image_size: int, train: bool) -> A.Compose:
 
 
 class LeafDataset(Dataset):
-    """Reads a split CSV produced by data/prepare_splits.py (image_path, label, class_name)."""
+    """Read a split CSV containing image_path, label and class_name columns."""
 
     def __init__(self, csv_path: str | Path, image_root: str | Path, transform: A.Compose, limit: int | None = None):
         df = pd.read_csv(csv_path)
